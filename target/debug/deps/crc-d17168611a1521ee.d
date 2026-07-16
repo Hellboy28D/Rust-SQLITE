@@ -1,0 +1,13 @@
+/Users/hellboy/Rust-SQLITE/target/debug/deps/crc-d17168611a1521ee.d: /Users/hellboy/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/crc-2.1.0/src/lib.rs /Users/hellboy/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/crc-2.1.0/src/crc16.rs /Users/hellboy/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/crc-2.1.0/src/crc32.rs /Users/hellboy/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/crc-2.1.0/src/crc64.rs /Users/hellboy/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/crc-2.1.0/src/crc8.rs /Users/hellboy/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/crc-2.1.0/src/table.rs /Users/hellboy/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/crc-2.1.0/src/util.rs
+
+/Users/hellboy/Rust-SQLITE/target/debug/deps/libcrc-d17168611a1521ee.rlib: /Users/hellboy/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/crc-2.1.0/src/lib.rs /Users/hellboy/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/crc-2.1.0/src/crc16.rs /Users/hellboy/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/crc-2.1.0/src/crc32.rs /Users/hellboy/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/crc-2.1.0/src/crc64.rs /Users/hellboy/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/crc-2.1.0/src/crc8.rs /Users/hellboy/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/crc-2.1.0/src/table.rs /Users/hellboy/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/crc-2.1.0/src/util.rs
+
+/Users/hellboy/Rust-SQLITE/target/debug/deps/libcrc-d17168611a1521ee.rmeta: /Users/hellboy/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/crc-2.1.0/src/lib.rs /Users/hellboy/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/crc-2.1.0/src/crc16.rs /Users/hellboy/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/crc-2.1.0/src/crc32.rs /Users/hellboy/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/crc-2.1.0/src/crc64.rs /Users/hellboy/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/crc-2.1.0/src/crc8.rs /Users/hellboy/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/crc-2.1.0/src/table.rs /Users/hellboy/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/crc-2.1.0/src/util.rs
+
+/Users/hellboy/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/crc-2.1.0/src/lib.rs:
+/Users/hellboy/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/crc-2.1.0/src/crc16.rs:
+/Users/hellboy/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/crc-2.1.0/src/crc32.rs:
+/Users/hellboy/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/crc-2.1.0/src/crc64.rs:
+/Users/hellboy/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/crc-2.1.0/src/crc8.rs:
+/Users/hellboy/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/crc-2.1.0/src/table.rs:
+/Users/hellboy/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/crc-2.1.0/src/util.rs:
